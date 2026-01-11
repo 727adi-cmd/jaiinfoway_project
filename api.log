@@ -1,0 +1,35 @@
+nohup: ignoring input
+
+> pet-profile-drawer@0.1.0 api
+> json-server --watch data/db.json --port 4000
+
+
+  \{^_^}/ hi!
+
+  Loading data/db.json
+  Done
+
+  Resources
+  http://localhost:4000/clients
+  http://localhost:4000/pets
+  http://localhost:4000/vaccinations
+  http://localhost:4000/grooming
+  http://localhost:4000/bookings
+
+  Home
+  http://localhost:4000
+
+  Type s + enter at any time to create a snapshot of the database
+  Watching...
+
+Some error occurred Error: listen EADDRINUSE: address already in use 127.0.0.1:4000
+    at Server.setupListenHandle [as _listen2] (node:net:1908:16)
+    at listenInCluster (node:net:1965:12)
+    at GetAddrInfoReqWrap.doListen [as callback] (node:net:2139:7)
+    at GetAddrInfoReqWrap.onlookup [as oncomplete] (node:dns:113:8) {
+  code: 'EADDRINUSE',
+  errno: -98,
+  syscall: 'listen',
+  address: '127.0.0.1',
+  port: 4000
+}
